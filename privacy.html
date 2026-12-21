@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7560d8">
+<title>隐私政策 / Privacy Policy — Zeus</title>
+<meta name="description" content="Zeus 本地优先 AI 研发工作台（macOS、Windows 与 iOS）隐私政策与数据保护说明。">
+<link rel="icon" href="assets/zeus-monogram.svg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="art-direction.css">
+<style>
+  .legal-page .site-header { border-bottom: 1px solid var(--line); }
+  .legal-page .brand-wordmark { font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif; font-size: 27px; font-weight: 900; line-height: 1; letter-spacing: -1.4px; gap: 0; color: var(--ink); }
+  .legal-wrap { width: min(820px, calc(100% - 48px)); margin: 48px auto 72px; }
+  .legal-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .legal-head h1 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -.03em; line-height: 1.25; }
+  .legal-meta { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .lang-switch { display: inline-flex; gap: 6px; padding: 4px; background: var(--pale); border-radius: 999px; }
+  .lang-switch button { padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 550; color: var(--muted); transition: background .15s, color .15s; }
+  .lang-switch button[aria-pressed="true"] { background: var(--purple); color: #fff; }
+  .legal-article { margin-top: 28px; font-size: 15px; line-height: 1.85; color: var(--ink); }
+  .legal-article h2 { margin-top: 32px; margin-bottom: 10px; font-size: 19px; letter-spacing: -.015em; }
+  .legal-article p { margin-bottom: 14px; color: #393446; }
+  .legal-article ul { margin: 0 0 16px; padding-left: 20px; color: #393446; }
+  .legal-article li { margin-bottom: 8px; }
+  .legal-article a { color: var(--purple); text-decoration: underline; text-underline-offset: 4px; }
+  .legal-callout { margin: 20px 0; padding: 16px 20px; background: var(--pale); border-left: 3px solid var(--purple); border-radius: 0 10px 10px 0; font-size: 14px; color: #393446; }
+  .legal-footer { border-top: 1px solid var(--line); padding: 24px 0 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; color: var(--muted); }
+  .legal-footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
+  .legal-footer a:hover { color: var(--purple); }
+</style>
+</head>
+<body class="legal-page">
+<a class="skip" href="#main">跳转到主要内容</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand brand-wordmark" href="index.html" aria-label="Zeus 首页"><span class="brand-initial">Z</span><span>EUS</span></a>
+  <nav class="top-links" aria-label="主导航"><a href="index.html">首页</a><a href="tour.html">产品导览</a><a href="privacy.html" aria-current="page">隐私政策</a><a href="support.html">技术支持</a></nav>
+</div></header>
+
+<main id="main" class="legal-wrap">
+  <div class="legal-head">
+    <div>
+      <h1>Zeus 隐私政策 / Privacy Policy</h1>
+      <p class="legal-meta">生效日期 / Effective Date: 2026-12-21 · Hypha Tech</p>
+    </div>
+    <div class="lang-switch" role="group" aria-label="切换语言">
+      <button type="button" data-lang="zh" aria-pressed="true">简体中文</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+
+  <article id="policy-zh" class="legal-article">
+    <div class="legal-callout">核心承诺：Zeus 是本地优先（Local-First）研发工作台。Zeus iOS 与桌面端不收集、不存储、不出售，也不向开发者服务器上传你的源码、任务、会话记录或个人数据。</div>
+
+    <h2>1. 我们不收集的数据</h2>
+    <p>Zeus iOS 客户端与桌面应用不集成任何第三方广告、跨应用追踪或行为分析 SDK（iOS 隐私清单声明 <code>NSPrivacyTracking = false</code> 且 <code>NSPrivacyCollectedDataTypes</code> 为空）。开发者不运营用于中转你项目源码或对话内容的云端服务器。</p>
+
+    <h2>2. 数据如何传输与存储（Zeus for iOS）</h2>
+    <ul>
+      <li><strong>点对点直连你的 Mac</strong>：配对完成后，Zeus iOS 仅通过你自己的私有 Tailscale 网络（标准 HTTPS / WSS TLS 加密）直接与运行在你 Mac 上的 Zeus 桌面端通信。</li>
+      <li><strong>设备凭据</strong>：配对时生成的 256 位随机访问令牌仅存于当前 iPhone 的 iOS 钥匙串（<code>WhenUnlockedThisDeviceOnly</code>，不同步至 iCloud）；你的 Mac 仅保存不可逆的 SHA-256 摘要。</li>
+      <li><strong>受保护本地缓存与草稿</strong>：已读项目/任务/会话快照及普通文本草稿存于应用私有目录，启用 iOS 完整文件保护（锁屏后不可读）并排除在 iCloud / iTunes 备份之外。审批请求与敏感问答仅驻留内存，不写入磁盘。</li>
+      <li><strong>只读示例预览</strong>：未配对 Mac 时你可主动进入离线只读示例工作区，示例内容全部内嵌于应用包内，不发起网络请求，也不写入钥匙串或业务缓存。</li>
+    </ul>
+
+    <h2>3. 设备权限使用说明</h2>
+    <ul>
+      <li><strong>相机权限（可选）</strong>：仅用于在本地扫描 Mac 上 Zeus 显示的配对二维码。相机画面实时在设备本地识别，不会拍照保存或上传。拒绝相机权限后，仍可通过手动输入 HTTPS 地址与六位配对码完成连接。</li>
+    </ul>
+
+    <h2>4. 第三方模型与外部工具</h2>
+    <p>当你在 Mac 桌面端自行配置外部 AI 模型或服务时，请求由你的 Mac 直接发往所选服务商，受对应服务商隐私政策约束；Zeus 不会代收或转发你的模型凭据。</p>
+
+    <h2>5. 数据删除与授权撤销</h2>
+    <ul>
+      <li>在 iPhone 上打开「连接 → 断开并清除本机缓存」，可立即删除本机钥匙串凭据、离线缓存与草稿。</li>
+      <li>在 Mac 上打开「设置 → 运行时 → 移动设备」，可随时单独撤销任意一台已配对 iPhone 的访问权限。</li>
+    </ul>
+
+    <h2>6. 联系我们</h2>
+    <p>如对本隐私政策有任何疑问或请求，请发送邮件至 <a href="mailto:zeus-support@hyphatech.cn">zeus-support@hyphatech.cn</a>，或访问 <a href="support.html">技术支持页面</a>。</p>
+  </article>
+
+  <article id="policy-en" class="legal-article" hidden>
+    <div class="legal-callout">Core Principle: Zeus is a local-first engineering workbench. Zeus for iOS and Desktop do not collect, store, sell, or upload your source code, tasks, conversations, or personal data to Hypha Tech servers.</div>
+
+    <h2>1. Data We Do Not Collect</h2>
+    <p>Zeus for iOS contains no third-party advertising, analytics, or cross-app tracking SDKs (its Apple Privacy Manifest declares <code>NSPrivacyTracking = false</code> and an empty <code>NSPrivacyCollectedDataTypes</code> list). Hypha Tech operates no cloud relay server for your project data.</p>
+
+    <h2>2. How Data Is Transmitted and Stored (Zeus for iOS)</h2>
+    <ul>
+      <li><strong>Direct Connection to Your Mac</strong>: Once paired, Zeus for iOS communicates directly with Zeus Desktop on your own Mac over your private Tailscale network using standard HTTPS / WSS (TLS) encryption.</li>
+      <li><strong>Device Credentials</strong>: The 256-bit random access token generated at pairing is stored solely in the local iOS Keychain (<code>WhenUnlockedThisDeviceOnly</code>, excluded from iCloud sync). Your Mac stores only its SHA-256 hash.</li>
+      <li><strong>Protected Local Cache &amp; Drafts</strong>: Cached snapshots and plain-text drafts are stored in the app's private Application Support directory with iOS Complete File Protection enabled and excluded from backups. Approvals and secret answers remain in memory only.</li>
+      <li><strong>Read-Only Demo Preview</strong>: Before pairing, you may explore a bundled offline read-only sample workspace. It makes no network calls and writes nothing to Keychain or local cache.</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera (Optional)</strong>: Used exclusively on-device to scan the pairing QR code displayed by Zeus on your Mac. Camera frames are never saved or uploaded. Manual HTTPS address and 6-digit code pairing works without camera access.</li>
+    </ul>
+
+    <h2>4. Third-Party AI Providers</h2>
+    <p>When you configure external AI model providers on your Mac, requests are sent directly from your Mac to your chosen provider under that provider's terms and privacy policy. Hypha Tech never proxies or stores your provider credentials.</p>
+
+    <h2>5. Deleting Data &amp; Revoking Access</h2>
+    <ul>
+      <li>Tap <strong>Connection → Disconnect &amp; Clear Local Cache</strong> on iPhone to immediately erase the local Keychain token, cached data, and drafts.</li>
+      <li>Open <strong>Settings → Runtime → Mobile Devices</strong> on Mac to revoke any paired device at any time.</li>
+    </ul>
+
+    <h2>6. Contact Us</h2>
+    <p>For privacy inquiries or assistance, email <a href="mailto:zeus-support@hyphatech.cn">zeus-support@hyphatech.cn</a> or visit the <a href="support.html">Support page</a>.</p>
+  </article>
+</main>
+
+<footer class="wrap legal-footer">
+  <span>© 2026 Hypha Tech · Zeus</span>
+  <nav aria-label="法律与支持"><a href="index.html">首页</a><a href="tour.html">产品导览</a><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a></nav>
+</footer>
+
+<script>
+  const langButtons = document.querySelectorAll('[data-lang]');
+  function setLang(lang) {
+    document.getElementById('policy-zh').hidden = lang !== 'zh';
+    document.getElementById('policy-en').hidden = lang !== 'en';
+    langButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
+  }
+  langButtons.forEach((btn) => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+  if (navigator.language && !navigator.language.toLowerCase().startsWith('zh')) setLang('en');
+</script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7560d8">
+<title>技术支持 / Support — Zeus</title>
+<meta name="description" content="Zeus 桌面端（macOS / Windows）与 iPhone 伴侣端官方技术支持、配对指南与联系方式。">
+<link rel="icon" href="assets/zeus-monogram.svg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="art-direction.css">
+<style>
+  .legal-page .site-header { border-bottom: 1px solid var(--line); }
+  .legal-page .brand-wordmark { font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif; font-size: 27px; font-weight: 900; line-height: 1; letter-spacing: -1.4px; gap: 0; color: var(--ink); }
+  .legal-wrap { width: min(820px, calc(100% - 48px)); margin: 48px auto 72px; }
+  .legal-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .legal-head h1 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -.03em; line-height: 1.25; }
+  .legal-meta { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .lang-switch { display: inline-flex; gap: 6px; padding: 4px; background: var(--pale); border-radius: 999px; }
+  .lang-switch button { padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 550; color: var(--muted); transition: background .15s, color .15s; }
+  .lang-switch button[aria-pressed="true"] { background: var(--purple); color: #fff; }
+  .support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 28px 0 36px; }
+  .support-card { padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+  .support-card h2 { font-size: 17px; margin-bottom: 8px; }
+  .support-card p { font-size: 14px; line-height: 1.7; color: var(--muted); margin-bottom: 14px; }
+  .support-card a.mail { color: var(--purple); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+  .faq-list details { border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; background: #fff; }
+  .faq-list summary { cursor: pointer; font-weight: 600; font-size: 15px; list-style: none; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list p { margin-top: 10px; font-size: 14px; line-height: 1.75; color: #393446; }
+  .section-title { font-size: 20px; margin: 32px 0 14px; }
+  .legal-footer { border-top: 1px solid var(--line); padding: 24px 0 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; color: var(--muted); }
+  .legal-footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
+  .legal-footer a:hover { color: var(--purple); }
+</style>
+</head>
+<body class="legal-page">
+<a class="skip" href="#main">跳转到主要内容</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand brand-wordmark" href="index.html" aria-label="Zeus 首页"><span class="brand-initial">Z</span><span>EUS</span></a>
+  <nav class="top-links" aria-label="主导航"><a href="index.html">首页</a><a href="tour.html">产品导览</a><a href="privacy.html">隐私政策</a><a href="support.html" aria-current="page">技术支持</a></nav>
+</div></header>
+
+<main id="main" class="legal-wrap">
+  <div class="legal-head">
+    <div>
+      <h1>Zeus 技术支持 / Support</h1>
+      <p class="legal-meta">macOS · Windows · iOS · Hypha Tech</p>
+    </div>
+    <div class="lang-switch" role="group" aria-label="切换语言">
+      <button type="button" data-lang="zh" aria-pressed="true">简体中文</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+
+  <section id="support-zh">
+    <div class="support-grid">
+      <div class="support-card">
+        <h2>邮件支持与问题反馈</h2>
+        <p>使用中遇到异常、配对问题或产品建议，请发送邮件说明系统版本、应用版本与复现步骤（请勿附带令牌、密钥或私有源码）。</p>
+        <a class="mail" href="mailto:zeus-support@hyphatech.cn">zeus-support@hyphatech.cn</a>
+      </div>
+      <div class="support-card">
+        <h2>桌面端下载</h2>
+        <p>Zeus iPhone 端需搭配 Mac 上的 Zeus 桌面应用使用。点击下方获取最新正式安装包。</p>
+        <a class="mail" href="https://zeus-download.hyphatech.cn/zeus/updates/Zeus-arm64.dmg">下载 macOS 版（Apple Silicon）</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">iPhone 端配对与常见问题</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>如何将 Zeus iPhone 连接到我的 Mac？</summary>
+        <p>1. 在 Mac 与 iPhone 上登录同一个 Tailscale 网络，并保持 Mac 上的 Zeus 运行。<br>2. 在 Mac 端打开「设置 → 运行时 → 移动设备」，启用连接并点击「连接新设备」。<br>3. 在 iPhone 端点击「扫描 Mac 上的二维码」（或手动输入 HTTPS 地址与六位配对码），核对两端设备指纹后在 Mac 点击允许即可。</p>
+      </details>
+      <details>
+        <summary>尚未连接 Mac 时可以先体验 iPhone 端吗？</summary>
+        <p>可以。在 iPhone 配对页点击「浏览只读示例工作区」，即可在离线状态下预览项目、任务、AI 会话、思考摘要与代码差异界面；示例数据完全隔离于真实业务。</p>
+      </details>
+      <details>
+        <summary>提示相机未授权怎么办？</summary>
+        <p>可以在配对页点击「前往系统设置开启相机」重新授权，或者无需开启相机，直接在下方输入 Mac 显示的 Tailscale HTTPS 地址与六位配对码完成配对。</p>
+      </details>
+      <details>
+        <summary>如何断开连接或撤销设备授权？</summary>
+        <p>在 iPhone 的「连接 → 断开并清除本机缓存」可立即清除本机令牌与缓存；在 Mac 的「设置 → 运行时 → 移动设备」可随时单独撤销任意一台已配对手机的访问权限。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="support-en" hidden>
+    <div class="support-grid">
+      <div class="support-card">
+        <h2>Email Support &amp; Bug Reports</h2>
+        <p>For bugs, pairing help, or feedback, email us with your OS version, app version, and reproduction steps (please do not include tokens, API keys, or private source code).</p>
+        <a class="mail" href="mailto:zeus-support@hyphatech.cn">zeus-support@hyphatech.cn</a>
+      </div>
+      <div class="support-card">
+        <h2>Desktop Download</h2>
+        <p>Zeus for iOS works as a companion to Zeus Desktop running on your Mac. Download the latest release below.</p>
+        <a class="mail" href="https://zeus-download.hyphatech.cn/zeus/updates/Zeus-arm64.dmg">Download for macOS (Apple Silicon)</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">iPhone Pairing &amp; FAQ</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>How do I pair Zeus for iOS with my Mac?</summary>
+        <p>1. Sign in to the same Tailscale network on both your Mac and iPhone, and keep Zeus running on your Mac.<br>2. On Mac, open Settings → Runtime → Mobile Devices, enable access, and click Pair a device.<br>3. On iPhone, scan the QR code (or enter the Tailscale HTTPS URL and 6-digit code manually), verify the device fingerprint on both screens, and click Allow on your Mac.</p>
+      </details>
+      <details>
+        <summary>Can I preview the iPhone app without a Mac?</summary>
+        <p>Yes. Tap "Preview Demo Workspace (Read-Only)" on the pairing screen to explore sample projects, tasks, AI sessions, reasoning summaries, and unified code diffs offline. Demo data is strictly isolated from real connections.</p>
+      </details>
+      <details>
+        <summary>What if camera access is denied?</summary>
+        <p>Tap "Open Settings to Enable Camera" on the pairing screen, or pair without camera access by entering the Tailscale HTTPS URL and 6-digit code shown on your Mac.</p>
+      </details>
+      <details>
+        <summary>How do I disconnect or revoke a device?</summary>
+        <p>Tap Connection → Disconnect &amp; Clear Local Cache on iPhone to erase local credentials and cached data. You can also revoke individual devices anytime from Settings → Runtime → Mobile Devices on your Mac.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap legal-footer">
+  <span>© 2026 Hypha Tech · Zeus</span>
+  <nav aria-label="法律与支持"><a href="index.html">首页</a><a href="tour.html">产品导览</a><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a></nav>
+</footer>
+
+<script>
+  const langButtons = document.querySelectorAll('[data-lang]');
+  function setLang(lang) {
+    document.getElementById('support-zh').hidden = lang !== 'zh';
+    document.getElementById('support-en').hidden = lang !== 'en';
+    langButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
+  }
+  langButtons.forEach((btn) => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+  if (navigator.language && !navigator.language.toLowerCase().startsWith('zh')) setLang('en');
+</script>
+</body>
+</html>
