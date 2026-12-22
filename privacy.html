@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7560d8">
 <title>隐私政策 / Privacy Policy — Zeus</title>
-<meta name="description" content="Zeus 本地优先 AI 研发工作台（macOS、Windows 与 iOS）隐私政策与数据保护说明。">
+<meta name="description" content="Zeus 本地优先 AI 研发工作台（macOS、Windows、iOS 及 Zeus Browser 浏览器扩展）隐私政策与数据保护说明。">
 <link rel="icon" href="assets/zeus-monogram.svg">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="art-direction.css">
@@ -40,7 +40,7 @@
   <div class="legal-head">
     <div>
       <h1>Zeus 隐私政策 / Privacy Policy</h1>
-      <p class="legal-meta">生效日期 / Effective Date: 2026-12-21 · Hypha Tech</p>
+      <p class="legal-meta">生效日期 / Effective Date: 2026-12-22 · Hypha Tech</p>
     </div>
     <div class="lang-switch" role="group" aria-label="切换语言">
       <button type="button" data-lang="zh" aria-pressed="true">简体中文</button>
@@ -49,10 +49,10 @@
   </div>
 
   <article id="policy-zh" class="legal-article">
-    <div class="legal-callout">核心承诺：Zeus 是本地优先（Local-First）研发工作台。Zeus iOS 与桌面端不收集、不存储、不出售，也不向开发者服务器上传你的源码、任务、会话记录或个人数据。</div>
+    <div class="legal-callout">核心承诺：Zeus 是本地优先（Local-First）研发工作台。Zeus 桌面端、iOS 端与 Zeus Browser 浏览器扩展不收集、不存储、不出售，也不向开发者服务器上传你的源码、任务、网页内容、会话记录或个人数据。</div>
 
     <h2>1. 我们不收集的数据</h2>
-    <p>Zeus iOS 客户端与桌面应用不集成任何第三方广告、跨应用追踪或行为分析 SDK（iOS 隐私清单声明 <code>NSPrivacyTracking = false</code> 且 <code>NSPrivacyCollectedDataTypes</code> 为空）。开发者不运营用于中转你项目源码或对话内容的云端服务器。</p>
+    <p>Zeus 桌面应用、iOS 客户端与 Zeus Browser 扩展不集成任何第三方广告、跨应用追踪或行为分析 SDK（iOS 隐私清单声明 <code>NSPrivacyTracking = false</code> 且 <code>NSPrivacyCollectedDataTypes</code> 为空）。开发者不运营用于中转你项目源码、网页正文或对话内容的云端服务器。</p>
 
     <h2>2. 数据如何传输与存储（Zeus for iOS）</h2>
     <ul>
@@ -67,24 +67,33 @@
       <li><strong>相机权限（可选）</strong>：仅用于在本地扫描 Mac 上 Zeus 显示的配对二维码。相机画面实时在设备本地识别，不会拍照保存或上传。拒绝相机权限后，仍可通过手动输入 HTTPS 地址与六位配对码完成连接。</li>
     </ul>
 
-    <h2>4. 第三方模型与外部工具</h2>
-    <p>当你在 Mac 桌面端自行配置外部 AI 模型或服务时，请求由你的 Mac 直接发往所选服务商，受对应服务商隐私政策约束；Zeus 不会代收或转发你的模型凭据。</p>
+    <h2>4. Zeus Browser 浏览器扩展（Chrome / Edge）</h2>
+    <ul>
+      <li><strong>访问范围与触发前提</strong>：Zeus Browser 仅在你于 Zeus 桌面端主动开启外部浏览器连接并授予权限后处理浏览器数据。基础权限用于获取顶层标签元数据（URL、标题、状态）并通过 <code>nativeMessaging</code> 与本机 Zeus 通信；仅在你通过扩展弹窗明确授权的网站上读取页面 DOM / 可访问性摘要、交互元素信息、截取画面或执行页面操作。</li>
+      <li><strong>可选高级权限</strong>：书签（<code>bookmarks</code>）、浏览历史（<code>history</code>）、下载（<code>downloads</code>）、剪贴板读写（<code>clipboardRead</code> / <code>clipboardWrite</code>）与网页调试（<code>debugger</code>）不会在安装时申请，仅在你主动点击「允许高级访问」并触发对应操作后使用。</li>
+      <li><strong>仅限本机通信与无持久化</strong>：扩展读取的数据仅通过 Chrome Native Messaging 传递给本机正在运行且经短期令牌校验的 Zeus 桌面端；扩展内不持久保存网页正文、账号密码或一次性验证码，仅在本地 <code>chrome.storage</code> 保存界面语言等非敏感偏好。</li>
+      <li><strong>限制使用承诺（Limited Use）</strong>：我们绝不出售、出租或将浏览器扩展获取的数据用于广告投放、用户画像或任何与单一用途无关的目的。Zeus Browser 对从浏览器 API 获取信息的处理严格遵守 Chrome Web Store 用户数据政策及其限制使用（Limited Use）要求。</li>
+    </ul>
 
-    <h2>5. 数据删除与授权撤销</h2>
+    <h2>5. 第三方模型与外部工具</h2>
+    <p>当你在桌面端自行配置外部 AI 模型或服务时，为完成你发起的任务，相关对话上下文或已授权网页摘要会由你的本机 Zeus 直接发往所选服务商，受对应服务商隐私政策约束；开发者不会代收或转发你的模型凭据，通过 Zeus 安全登录窗口填写的凭据也不会发送给模型服务商或写入扩展日志。</p>
+
+    <h2>6. 数据删除与授权撤销</h2>
     <ul>
       <li>在 iPhone 上打开「连接 → 断开并清除本机缓存」，可立即删除本机钥匙串凭据、离线缓存与草稿。</li>
       <li>在 Mac 上打开「设置 → 运行时 → 移动设备」，可随时单独撤销任意一台已配对 iPhone 的访问权限。</li>
+      <li>在 Chrome / Edge 中可随时通过 Zeus Browser 扩展弹窗或 <code>chrome://extensions</code> 按站点撤销授权；在 Zeus 桌面端关闭外部浏览器开关会立即使本地会话令牌失效，卸载扩展即清除其本地存储。</li>
     </ul>
 
-    <h2>6. 联系我们</h2>
+    <h2>7. 联系我们</h2>
     <p>如对本隐私政策有任何疑问或请求，请发送邮件至 <a href="mailto:imchenway@gmail.com">imchenway@gmail.com</a>，或访问 <a href="support.html">技术支持页面</a>。</p>
   </article>
 
   <article id="policy-en" class="legal-article" hidden>
-    <div class="legal-callout">Core Principle: Zeus is a local-first engineering workbench. Zeus for iOS and Desktop do not collect, store, sell, or upload your source code, tasks, conversations, or personal data to Hypha Tech servers.</div>
+    <div class="legal-callout">Core Principle: Zeus is a local-first engineering workbench. Zeus Desktop, Zeus for iOS, and the Zeus Browser extension do not collect, store, sell, or upload your source code, tasks, webpage content, conversations, or personal data to Hypha Tech servers.</div>
 
     <h2>1. Data We Do Not Collect</h2>
-    <p>Zeus for iOS contains no third-party advertising, analytics, or cross-app tracking SDKs (its Apple Privacy Manifest declares <code>NSPrivacyTracking = false</code> and an empty <code>NSPrivacyCollectedDataTypes</code> list). Hypha Tech operates no cloud relay server for your project data.</p>
+    <p>Zeus Desktop, Zeus for iOS, and the Zeus Browser extension contain no third-party advertising, analytics, or cross-app tracking SDKs (the iOS Apple Privacy Manifest declares <code>NSPrivacyTracking = false</code> and an empty <code>NSPrivacyCollectedDataTypes</code> list). Hypha Tech operates no cloud relay server for your project or browsing data.</p>
 
     <h2>2. How Data Is Transmitted and Stored (Zeus for iOS)</h2>
     <ul>
@@ -99,16 +108,25 @@
       <li><strong>Camera (Optional)</strong>: Used exclusively on-device to scan the pairing QR code displayed by Zeus on your Mac. Camera frames are never saved or uploaded. Manual HTTPS address and 6-digit code pairing works without camera access.</li>
     </ul>
 
-    <h2>4. Third-Party AI Providers</h2>
-    <p>When you configure external AI model providers on your Mac, requests are sent directly from your Mac to your chosen provider under that provider's terms and privacy policy. Hypha Tech never proxies or stores your provider credentials.</p>
+    <h2>4. Zeus Browser Extension (Chrome / Edge)</h2>
+    <ul>
+      <li><strong>Data Accessed &amp; Explicit Authorization</strong>: Zeus Browser processes browser data only after you enable the connection in Zeus Desktop and grant permissions. Core permissions read minimal tab metadata (URL, title, tab state) and communicate via <code>nativeMessaging</code> with your local Zeus instance; page DOM/accessibility summaries, interactive element metadata, screenshots, and page actions run only on websites you explicitly authorize via the extension popup.</li>
+      <li><strong>Optional Advanced Permissions</strong>: <code>bookmarks</code>, <code>history</code>, <code>downloads</code>, <code>clipboardRead</code>, <code>clipboardWrite</code>, and <code>debugger</code> are not requested at install time and are accessed only if you explicitly click "Allow advanced access" and invoke a matching feature.</li>
+      <li><strong>Local-Only Bridge &amp; No Extension Persistence</strong>: Data collected by Zeus Browser is sent solely via Chrome Native Messaging to the locally running Zeus Desktop instance authenticated with a short-lived local token. The extension does not persistently store webpage content, passwords, or one-time verification codes; only non-sensitive UI preferences (such as language) are stored locally in <code>chrome.storage</code>.</li>
+      <li><strong>Chrome Web Store Limited Use</strong>: We never sell, rent, or transfer browser data for advertising, profiling, creditworthiness, or any purpose unrelated to the extension's single purpose (letting your local Zeus Desktop app inspect and operate tabs you explicitly authorize). Zeus Browser's use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
+    </ul>
 
-    <h2>5. Deleting Data &amp; Revoking Access</h2>
+    <h2>5. Third-Party AI Providers</h2>
+    <p>When you configure external AI model providers in Zeus Desktop, relevant conversation context or authorized page summaries needed to complete your task are sent directly from your computer to your chosen provider under that provider's terms and privacy policy. Hypha Tech never proxies or stores your provider credentials, and credentials entered via Zeus secure sign-in prompts are never sent to AI providers or written to extension logs.</p>
+
+    <h2>6. Deleting Data &amp; Revoking Access</h2>
     <ul>
       <li>Tap <strong>Connection → Disconnect &amp; Clear Local Cache</strong> on iPhone to immediately erase the local Keychain token, cached data, and drafts.</li>
       <li>Open <strong>Settings → Runtime → Mobile Devices</strong> on Mac to revoke any paired device at any time.</li>
+      <li>In Chrome or Edge, you can grant or revoke site and optional permissions anytime via the Zeus Browser popup or <code>chrome://extensions</code>. Turning off the browser extension toggle in Zeus Desktop immediately invalidates the local session token, and uninstalling the extension clears its local storage.</li>
     </ul>
 
-    <h2>6. Contact Us</h2>
+    <h2>7. Contact Us</h2>
     <p>For privacy inquiries or assistance, email <a href="mailto:imchenway@gmail.com">imchenway@gmail.com</a> or visit the <a href="support.html">Support page</a>.</p>
   </article>
 </main>
